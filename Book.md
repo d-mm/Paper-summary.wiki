@@ -1,1 +1,1 @@
-> deep learning(花书)
+> (deep learning(花书))[https://www.jianguoyun.com/p/DSFeOsIQ2KGyBxiVzJgC]
