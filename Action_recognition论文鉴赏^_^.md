@@ -10,7 +10,7 @@ xx
 
 ### 经典方法
 
-> [https://hal.inria.fr/hal-00873267v2/document](https://hal.inria.fr/hal-00873267v2/document)(2013)
+> (https://hal.inria.fr/hal-00873267v2/document)[https://hal.inria.fr/hal-00873267v2/document](2013)
 
 一到三句话总结：这篇论文提出了什么厉害的方法，解决了之前方法存在的xx不足，在xx上达到了xx效果。
 
