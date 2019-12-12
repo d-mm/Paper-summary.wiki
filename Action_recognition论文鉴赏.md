@@ -19,6 +19,6 @@ xx
 
 ### dm搜集到的资料
 
->[傅梦雨](https://www.jianguoyun.com/p/DRbBDS0Qv6DyBxjKzK8C)(2017)
+>[傅梦雨](https://www.jianguoyun.com/p/DXAQtI4Qv6DyBxih1a8C)(2017)
 
 这篇论文用的是Caffe框架，采用双通道DCNN方法。
