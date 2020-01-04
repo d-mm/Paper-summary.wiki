@@ -21,3 +21,7 @@
 ![avts](https://github.com/d-mm/Paper-summary/blob/master/self-aot.png)
 
 预训练任务为判断视频的时间方向。
+
+### [SELF-SUPERVISED & MULTI-MODAL VIDEO LEARNING](https://actionclassification-videomodelling.github.io/downloads/CVPR2019-Action-Video-tutorial-self-supervised-and-multimodal-video-modelling.pdf)
+
+> []()
