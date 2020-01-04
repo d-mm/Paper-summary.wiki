@@ -1,6 +1,6 @@
-> [SCSampler: Sampling Salient Clips from Video for Efficient Action Recognition](https://arxiv.org/pdf/1904.04289.pdf)[[tutorial](https://actionclassification-videomodelling.github.io/downloads/LT_tutorial2.pdf)]
+~~ > [SCSampler: Sampling Salient Clips from Video for Efficient Action Recognition](https://arxiv.org/pdf/1904.04289.pdf)[[tutorial](https://actionclassification-videomodelling.github.io/downloads/LT_tutorial2.pdf)] 
 
-在长视频中，存在大量与视频无关的帧，本文利用一个sampler挑选出显著（相关）的帧，从而降低了运算时间，并提高了performance。
+在长视频中，存在大量与视频无关的帧，本文利用一个sampler挑选出显著（相关）的帧，从而降低了运算时间，并提高了performance。~~
 
 ### [Self-Supervised Learning  Using the Time Axis](https://actionclassification-videomodelling.github.io/downloads/LT_tutorial3.pdf)
 
