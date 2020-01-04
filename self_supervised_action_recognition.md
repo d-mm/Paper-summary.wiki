@@ -24,4 +24,9 @@
 
 ### [SELF-SUPERVISED & MULTI-MODAL VIDEO LEARNING](https://actionclassification-videomodelling.github.io/downloads/CVPR2019-Action-Video-tutorial-self-supervised-and-multimodal-video-modelling.pdf)
 
-> []()
+> [Self-Supervised Video Representation Learning With Odd-One-Out Networks](https://arxiv.org/pdf/1611.06646.pdf)(CVPR 2017)
+
+![avts](https://github.com/d-mm/Paper-summary/blob/master/self-odd.png)
+
+预训练任务是找到输入样本中odd的那一个，即乱序的。
+
