@@ -12,3 +12,8 @@
 
 > [Cooperative Learning of Audio and Video Models from Self-Supervised Synchronization](https://papers.nips.cc/paper/8002-cooperative-learning-of-audio-and-video-models-from-self-supervised-synchronization.pdf)(NeuIPS 18)
 
+![avts](https://github.com/d-mm/Paper-summary/blob/master/self-avts.png)
+
+基本思想与上一篇文章相似，利用audio和visual之间的correspondence，不同之处在于这里是audio和visual之间是否同步sync。主要改进点在于采用课程学习（由易到难），负样本的挑选策略，contrastive loss。在下游的audio classification和action recognition任务上取得了较大的提升。
+
+
