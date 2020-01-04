@@ -16,4 +16,8 @@
 
 基本思想与上一篇文章相似，利用audio和visual之间的correspondence，不同之处在于这里是audio和visual之间是否同步sync。主要改进点在于采用课程学习（由易到难），负样本的挑选策略，contrastive loss。在下游的audio classification和action recognition任务上取得了较大的提升。
 
+[Learning and Using the Arrow of Time](https://vcg.seas.harvard.edu/publications/learning-and-using-the-arrow-of-time/paper)(CVPR 2018)
 
+![avts](https://github.com/d-mm/Paper-summary/blob/master/self-aot.png)
+
+预训练任务为判断视频的时间方向。
