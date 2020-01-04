@@ -9,3 +9,6 @@
 ![avc](https://github.com/d-mm/Paper-summary/blob/master/self-avc.png)
 
 视频的audio-visual之间存在correspondence，本文通过audio-visual correspondence预训练任务，发现可以得到更好的visual和audio的表示，在下游任务包括sound classification、image classification取得了sota。
+
+> [Cooperative Learning of Audio and Video Models from Self-Supervised Synchronization](https://papers.nips.cc/paper/8002-cooperative-learning-of-audio-and-video-models-from-self-supervised-synchronization.pdf)(NeuIPS 18)
+
