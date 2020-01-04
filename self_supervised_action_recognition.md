@@ -30,3 +30,8 @@
 
 预训练任务是找到输入样本中odd的那一个，即乱序的。
 
+> [LEARNING VIDEO REPRESENTATIONS USING CONTRASTIVE BIDIRECTIONAL TRANSFORMER](https://arxiv.org/pdf/1906.05743.pdf)
+
+待阅读
+
+
