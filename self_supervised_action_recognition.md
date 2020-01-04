@@ -5,6 +5,7 @@
 ### [Self-Supervised Learning  Using the Time Axis](https://actionclassification-videomodelling.github.io/downloads/LT_tutorial3.pdf)
 
 > [Look, Listen and Learn](http://openaccess.thecvf.com/content_ICCV_2017/papers/Arandjelovic_Look_Listen_and_ICCV_2017_paper.pdf)(ICCV 17)
+
 ![avc](https://github.com/d-mm/Paper-summary/blob/master/self-avc.png)
 
 视频的audio-visual之间存在correspondence，本文通过audio-visual correspondence预训练任务，发现可以得到更好的visual和audio的表示，在下游任务包括sound classification、image classification取得了sota。
