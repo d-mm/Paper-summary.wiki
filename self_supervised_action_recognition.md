@@ -4,5 +4,5 @@
 
 ### [Self-Supervised Learning  Using the Time Axis](https://actionclassification-videomodelling.github.io/downloads/LT_tutorial3.pdf)
 
-> [Look, Listen and Learn](Look, Listen and Learn)(ICCV 17)
+> [Look, Listen and Learn](http://openaccess.thecvf.com/content_ICCV_2017/papers/Arandjelovic_Look_Listen_and_ICCV_2017_paper.pdf)(ICCV 17)
 
