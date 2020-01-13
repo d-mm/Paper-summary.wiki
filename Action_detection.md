@@ -6,5 +6,7 @@
 
 > [Efficient Action Detection in Untrimmed Videos via Multi-Task Learning](https://faculty.ucmerced.edu/snewsam/papers/Zhu_WACV17_EfficientActionDetection.pdf)(WACV 2016)
 
+> [SlowFast Networks for Video Recognition](https://arxiv.org/pdf/1812.03982.pdf)[[code](https://github.com/facebookresearch/SlowFast)](ICCV 2019)
+
 
 
