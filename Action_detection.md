@@ -1,0 +1,10 @@
+> [时序行为检测知乎专栏](https://zhuanlan.zhihu.com/p/26603387)
+
+> [Temporal action localization in untrimmed videos via multi-stage cnns](https://arxiv.org/pdf/1601.02129.pdf)(CVPR 2016)
+
+> [Temporal Action Localization with Pyramid of Score Distribution Features](http://openaccess.thecvf.com/content_cvpr_2016/papers/Yuan_Temporal_Action_Localization_CVPR_2016_paper.pdf)(CVPR 2016)
+
+> [Efficient Action Detection in Untrimmed Videos via Multi-Task Learning](https://faculty.ucmerced.edu/snewsam/papers/Zhu_WACV17_EfficientActionDetection.pdf)(WACV 2016)
+
+
+
