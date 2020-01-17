@@ -8,5 +8,7 @@
 
 > [SlowFast Networks for Video Recognition](https://arxiv.org/pdf/1812.03982.pdf)[[code](https://github.com/facebookresearch/SlowFast)](ICCV 2019)
 
+> [AVA: A Video Dataset of Spatio-temporally Localized Atomic Visual Actions](https://kopernio.com/viewer?doi=arXiv:1705.08421&route=6)(CVPR 2018)
+
 
 
