@@ -30,6 +30,17 @@
 
 目前用self-supervised做action-classification中performance最好的模型。主要工作是将BERT从自然语言拓展到了video-level，为了解决图像没有固定类别的问题，将softmax loss改成了NCE loss。损失函数是去最大化video frame和对应的句子之间的互信息 + MLM loss + NCE loss。
 
+> [Shuffle and Learn: Unsupervised Learning using Temporal Order Verification](https://arxiv.org/pdf/1603.08561)(ECCV 2016)
+
+self-supervised比较早期的一篇工作，预训练任务是判断3张图片的顺序是否乱序（order verification），即一个二分类任务。预训练后的网络比random initialization效果好。
+
+> [Unsupervised Representation Learning by Sorting Sequences](https://arxiv.org/pdf/1708.01246)(ICCV 2017)
+
+和上一篇论文类似，不同之处有两点：
+1)这里是一个多分类问题，类别数目为n!/2；
+2)增加了pairwise的feature extraction部分。
+
+
 
 
 
