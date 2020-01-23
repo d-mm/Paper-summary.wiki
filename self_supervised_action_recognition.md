@@ -26,8 +26,14 @@
 
 预训练任务是找到输入样本中odd的那一个，即乱序的。
 
-> [LEARNING VIDEO REPRESENTATIONS USING CONTRASTIVE BIDIRECTIONAL TRANSFORMER](https://arxiv.org/pdf/1906.05743.pdf)
+> [LEARNING VIDEO REPRESENTATIONS USING CONTRASTIVE BIDIRECTIONAL TRANSFORMER](https://arxiv.org/pdf/1906.05743.pdf)(ICLR 2019 666被拒)
 
-待阅读
+目前用self-supervised做action-classification中performance最好的模型。主要工作是将BERT从自然语言拓展到了video-level，为了解决图像没有固定类别的问题，将softmax loss改成了NCE loss。损失函数是去最大化video frame和对应的句子之间的互信息 + MLM loss + NCE loss。
+
+
+
+
+
+
 
 
