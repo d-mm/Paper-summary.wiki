@@ -32,7 +32,17 @@ self-supervised比较早期的一篇工作，预训练任务是判断3张图片�
 1)这里是一个多分类问题，类别数目为n!/2；
 2)增加了pairwise的feature extraction部分。
 
+> [Self-supervised Spatiotemporal Learning via Video Clip Order Prediction](http://openaccess.thecvf.com/content_CVPR_2019/papers/Xu_Self-Supervised_Spatiotemporal_Learning_via_Video_Clip_Order_Prediction_CVPR_2019_paper.pdf)(CVPR 2019)
 
+将上一篇论文的工作从video frame拓展到了video clip，网路从2d拓展到了3d。尝试了3种网络，c3d，r3d，r(2+1)d.
+
+> [Self-supervised Spatio-temporal Representation Learning for Videos by Predicting Motion and Appearance Statistics](https://arxiv.org/pdf/1904.03597.pdf)(CVPR 2019)
+
+上述几篇的自监督任务基本和order有关，这篇的自监督任务是预测motion和appearance的statistics，比如largest motion direction等
+
+> [Self-Supervised Spatiotemporal Feature Learning via Video Rotation Prediction](https://arxiv.org/pdf/1811.11387)
+
+预训练任务为预测图像旋转的角度。
 
 
 
