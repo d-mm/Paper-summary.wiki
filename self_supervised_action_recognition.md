@@ -44,8 +44,9 @@ self-supervised比较早期的一篇工作，预训练任务是判断3张图片�
 
 预训练任务为预测图像旋转的角度。
 
+> [Video Representation Learning by Dense Predictive Coding](http://openaccess.thecvf.com/content_ICCVW_2019/papers/HVU/Han_Video_Representation_Learning_by_Dense_Predictive_Coding_ICCVW_2019_paper.pdf)(ICCV 2019 workshop)[[code](https://github.com/TengdaHan/DPC)]
 
-
+基本思想是利用时间t之前的若干帧去预测t之后的帧，采用了seq2seq的结构，loss函数是NCE函数。
 
 
 
