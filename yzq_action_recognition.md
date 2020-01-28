@@ -26,9 +26,11 @@ DT的改进，改进之处在于消除了camera motion。方法是通过SURF描�
 3)数据增广；
 4)更大的dropout。
 
-> [I3D Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset](arx)
+> [Spatiotemporal Residual Networks for Video Action Recognition](https://papers.nips.cc/paper/6433-spatiotemporal-residual-networks-for-video-action-recognition.pdf)(NIPS 2016)([code](https://github.com/feichtenhofer/st-resnet))
 
-> [Spatiotemporal Residual Networks for Video Action Recognition](arx)
+双流法的改进，引入了残差连接（residual connection）和横向连接（lateral connection）。
 
 >  [Rethinking Spatiotemporal Feature Learning:Speed-Accuracy Trade-offs in Video Classification](arx)
+
+> [I3D Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset](arx)
 
