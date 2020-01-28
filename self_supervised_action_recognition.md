@@ -1,4 +1,4 @@
-### [Self-Supervised Learning  Using the Time Axis](https://actionclassification-videomodelling.github.io/downloads/LT_tutorial3.pdf)
+### [ICCV tutorial 1 Self-Supervised Learning  Using the Time Axis](https://actionclassification-videomodelling.github.io/downloads/LT_tutorial3.pdf)
 
 > [Look, Listen and Learn](http://openaccess.thecvf.com/content_ICCV_2017/papers/Arandjelovic_Look_Listen_and_ICCV_2017_paper.pdf)(ICCV 17)
 
@@ -12,12 +12,13 @@
 
 预训练任务为判断视频的时间方向。
 
-### [SELF-SUPERVISED & MULTI-MODAL VIDEO LEARNING](https://actionclassification-videomodelling.github.io/downloads/CVPR2019-Action-Video-tutorial-self-supervised-and-multimodal-video-modelling.pdf)
+### [ICCV tutorial 2 SELF-SUPERVISED & MULTI-MODAL VIDEO LEARNING](https://actionclassification-videomodelling.github.io/downloads/CVPR2019-Action-Video-tutorial-self-supervised-and-multimodal-video-modelling.pdf)
 
 > [Self-Supervised Video Representation Learning With Odd-One-Out Networks](https://arxiv.org/pdf/1611.06646.pdf)(CVPR 2017)
 
 预训练任务是找到输入样本中odd的那一个，即乱序的。
 
+### self-supervised learning for video
 > [LEARNING VIDEO REPRESENTATIONS USING CONTRASTIVE BIDIRECTIONAL TRANSFORMER](https://arxiv.org/pdf/1906.05743.pdf)(ICLR 2019 666被拒)
 
 目前用self-supervised做action-classification中performance最好的模型。主要工作是将BERT从自然语言拓展到了video-level，为了解决图像没有固定类别的问题，将softmax loss改成了NCE loss。损失函数是去最大化video frame和对应的句子之间的互信息 + MLM loss + NCE loss。
