@@ -38,6 +38,7 @@ DT的改进，改进之处在于消除了camera motion。方法是通过SURF描�
 
 3D卷积的缺点在于增加了参数量，导致容易过拟合，另外计算量过大。本文探究了2个问题：1)3d卷积应该用在哪里；2)时域和空域分开卷积是否优于传统的3d卷积。实验证明，bottom 2d+ top 3d的组合最优；时域和空域分开卷积优于传统的3d卷积。
 
+> [Non-local Neural Networks](https://arxiv.org/pdf/1711.07971.pdf)(CVPR 2018)
 
-
+提出了一种非局部的网络（non-local），基本思想是之前的卷积局限于neighbor，而non-local网络在某一position的response是所有position的weighted sum。
 
