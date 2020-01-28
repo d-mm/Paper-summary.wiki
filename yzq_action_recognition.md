@@ -30,7 +30,14 @@ DT的改进，改进之处在于消除了camera motion。方法是通过SURF描�
 
 双流法的改进，引入了残差连接（residual connection）和横向连接（lateral connection）。
 
->  [Rethinking Spatiotemporal Feature Learning:Speed-Accuracy Trade-offs in Video Classification](arx)
+> [I3D Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset](https://arxiv.org/pdf/1705.07750)(CVPR 2017)
 
-> [I3D Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset](arx)
+本文验证了先在大规模数据集Kinetic上训练，可以提升其他数据集上的效果。并提出了I3D，即将2D的卷积核在时间轴上重复多次。另外总结归纳了多种不同的视频分类的architecture。
+
+>  [S3D Rethinking Spatiotemporal Feature Learning:Speed-Accuracy Trade-offs in Video Classification](https://arxiv.org/pdf/1712.04851)(ECCV 2018)
+
+3D卷积的缺点在于增加了参数量，导致容易过拟合，另外计算量过大。本文探究了2个问题：1)3d卷积应该用在哪里；2)时域和空域分开卷积是否优于传统的3d卷积。实验证明，bottom 2d+ top 3d的组合最优；时域和空域分开卷积优于传统的3d卷积。
+
+
+
 
