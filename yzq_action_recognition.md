@@ -18,7 +18,13 @@ DT的改进，改进之处在于消除了camera motion。方法是通过SURF描�
 
 连续的frame采样过于冗余，所以本文丢弃了dense temporal sampling，采用了sparse temporal sampling和video level的supervision，其优点在于可以建模长距离的依赖。具体做法是将一个视频片段分成K个segments。
 
-> [Towards Good Practices for Very Deep Two-Stream ConvNets](arx)(techique report)
+> [Towards Good Practices for Very Deep Two-Stream ConvNets](https://arxiv.org/pdf/1507.02159)(techique report)([code](https://github.com/bryanyzhu/two-stream-pytorch))
+
+本文将双流法的网络的深度变深，并提出几种方法来缓解过拟合：
+1)预训练；
+2)更小的学习率；
+3)数据增广；
+4)更大的dropout。
 
 > [I3D Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset](arx)
 
