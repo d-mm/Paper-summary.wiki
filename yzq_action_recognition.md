@@ -2,13 +2,13 @@
 
 DT的改进，改进之处在于消除了camera motion。方法是通过SURF描述子和dense optical flow匹配特征点。
 
-> [C3D Learning Spatiotemporal Features with 3D Convolutional Networks](https://arxiv.org/pdf/1412.0767)(ICCV 2015)
-
-本文提出3D CNN for action recognition，即卷积核为三维的。
-
 > [Two-Stream Convolutional Networks for Action Recognition in Videos](https://papers.nips.cc/paper/5353-two-stream-convolutional-networks-for-action-recognition-in-videos.pdf)(NIPS 2014)
 
 双流法
+
+> [C3D Learning Spatiotemporal Features with 3D Convolutional Networks](https://arxiv.org/pdf/1412.0767)(ICCV 2015)
+
+本文提出3D CNN for action recognition，即卷积核为三维的。
 
 >  [Temporal Segment Networks: Towards Good Practices for Deep Action Recognition](https://arxiv.org/pdf/1608.00859)(ECCV 2016)
 
