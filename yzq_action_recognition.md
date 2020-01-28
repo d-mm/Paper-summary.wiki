@@ -1,0 +1,28 @@
+> [A Key Volume Mining Deep Framework for Action Recognition](https://zpascal.net/cvpr2016/Zhu_A_Key_Volume_CVPR_2016_paper.pdf)(CVPR 2016)
+
+对于一段video clip，通常其中只有一些key volume表达了这个video的类别，若把所有的volume都当做训练样本是不对的。本文提出了一种方法，同时去鉴别key volume和做action classification。本质思想是多实例学习。
+
+> [IDT Action Recognition with Improved Trajectories](https://hal.inria.fr/hal-00873267v2/document)(ICCV 2013)[[project](http://lear.inrialpes.fr/~wang/improved_trajectories)]
+
+DT的改进，改进之处在于消除了camera motion。方法是通过SURF描述子和dense optical flow匹配特征点。
+
+> [C3D Learning Spatiotemporal Features with 3D Convolutional Networks](https://arxiv.org/pdf/1412.0767)(ICCV 2015)
+
+本文提出3D CNN for action recognition，即卷积核为三维的。
+
+> [Two-Stream Convolutional Networks for Action Recognition in Videos](https://papers.nips.cc/paper/5353-two-stream-convolutional-networks-for-action-recognition-in-videos.pdf)(NIPS 2014)
+
+双流法
+
+>  [Temporal Segment Networks: Towards Good Practices for Deep Action Recognition](https://arxiv.org/pdf/1608.00859)(ECCV 2016)
+
+连续的frame采样过于冗余，所以本文丢弃了dense temporal sampling，采用了sparse temporal sampling和video level的supervision，其优点在于可以建模长距离的依赖。具体做法是将一个视频片段分成K个segments。
+
+> [Towards Good Practices for Very Deep Two-Stream ConvNets](arx)(techique report)
+
+> [I3D Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset](arx)
+
+> [Spatiotemporal Residual Networks for Video Action Recognition](arx)
+
+>  [Rethinking Spatiotemporal Feature Learning:Speed-Accuracy Trade-offs in Video Classification](arx)
+
